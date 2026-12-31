@@ -1,0 +1,182 @@
+{"text": "go to workspace 2", "tool": "switch_workspace", "args": {"target": "2"}}
+{"text": "take me to workspace two please", "tool": "switch_workspace", "args": {"target": "2"}}
+{"text": "could you hop over to workspace 2", "tool": "switch_workspace", "args": {"target": "2"}}
+{"text": "workspace seven", "tool": "switch_workspace", "args": {"target": "7"}}
+{"text": "show me what's on workspace 7", "tool": "switch_workspace", "args": {"target": "7"}}
+{"text": "next workspace", "tool": "switch_workspace", "args": {"target": "next"}}
+{"text": "one workspace over to the right", "tool": "switch_workspace", "args": {"target": "next"}}
+{"text": "back to the workspace I was on before", "tool": "switch_workspace", "args": {"target": "previous"}}
+{"text": "move this window to workspace 3", "tool": "window_action", "args": {"action": "move_workspace", "workspace": 3}}
+{"text": "chuck this window onto workspace three", "tool": "window_action", "args": {"action": "move_workspace", "workspace": 3}}
+{"text": "close this window", "tool": "window_action", "args": {"action": "close"}}
+{"text": "get rid of this window", "tool": "window_action", "args": {"action": "close"}}
+{"text": "um can you close this", "tool": "window_action", "args": {"action": "close"}}
+{"text": "make this full screen", "tool": "window_action", "args": {"action": "fullscreen"}}
+{"text": "I want this window to fill the entire screen", "tool": "window_action", "args": {"action": "fullscreen"}}
+{"text": "float this window", "tool": "window_action", "args": {"action": "float"}}
+{"text": "focus the window on the left", "tool": "window_action", "args": {"action": "focus_left"}}
+{"text": "jump to the left window", "tool": "window_action", "args": {"action": "focus_left"}}
+{"text": "focus the window below", "tool": "window_action", "args": {"action": "focus_down"}}
+{"text": "swap this window with the one on the right", "tool": "window_action", "args": {"action": "swap_right"}}
+{"text": "put this window in the middle of the screen", "tool": "window_action", "args": {"action": "center"}}
+{"text": "toggle the split", "tool": "window_action", "args": {"action": "toggle_split"}}
+{"text": "turn it up", "tool": "adjust_audio", "args": {"action": "up"}}
+{"text": "louder please", "tool": "adjust_audio", "args": {"action": "up"}}
+{"text": "I can barely hear this, crank it up", "tool": "adjust_audio", "args": {"action": "up"}}
+{"text": "turn the volume down a bit", "tool": "adjust_audio", "args": {"action": "down"}}
+{"text": "it's way too loud", "tool": "adjust_audio", "args": {"action": "down"}}
+{"text": "mute", "tool": "adjust_audio", "args": {"action": "mute"}}
+{"text": "kill the sound", "tool": "adjust_audio", "args": {"action": "mute"}}
+{"text": "unmute", "tool": "adjust_audio", "args": {"action": "unmute"}}
+{"text": "give me the sound back", "tool": "adjust_audio", "args": {"action": "unmute"}}
+{"text": "set the volume to 40 percent", "tool": "adjust_audio", "args": {"action": "set", "value": 40}}
+{"text": "volume forty", "tool": "adjust_audio", "args": {"action": "set", "value": 40}}
+{"text": "brighter please", "tool": "adjust_display", "args": {"action": "up"}}
+{"text": "I can't see the screen, turn up the brightness", "tool": "adjust_display", "args": {"action": "up"}}
+{"text": "dim the screen", "tool": "adjust_display", "args": {"action": "down"}}
+{"text": "this display is blinding me", "tool": "adjust_display", "args": {"action": "down"}}
+{"text": "brightness 70 percent", "tool": "adjust_display", "args": {"action": "set", "value": 70}}
+{"text": "turn on night light", "tool": "adjust_display", "args": {"action": "nightlight"}}
+{"text": "toggle the nightlight", "tool": "adjust_display", "args": {"action": "nightlight"}}
+{"text": "pause", "tool": "media_control", "args": {"action": "play_pause"}}
+{"text": "pause the music", "tool": "media_control", "args": {"action": "play_pause"}}
+{"text": "resume playback", "tool": "media_control", "args": {"action": "play_pause"}}
+{"text": "next song", "tool": "media_control", "args": {"action": "next"}}
+{"text": "skip this one", "tool": "media_control", "args": {"action": "next"}}
+{"text": "play the last track again", "tool": "media_control", "args": {"action": "previous"}}
+{"text": "what song is this", "tool": "media_control", "args": {"action": "status"}}
+{"text": "who's singing right now", "tool": "media_control", "args": {"action": "status"}}
+{"text": "open Spotify", "tool": "open_app", "args": {"name": "Spotify"}}
+{"text": "fire up spotify would you", "tool": "open_app", "args": {"name": "Spotify"}}
+{"text": "open a terminal", "tool": "open_app", "args": {"name": "terminal"}}
+{"text": "give me a terminal", "tool": "open_app", "args": {"name": "terminal"}}
+{"text": "launch Blender", "tool": "open_app", "args": {"name": "Blender"}}
+{"text": "I need the calculator", "tool": "open_app", "args": {"name": "calculator"}}
+{"text": "open the browser", "tool": "open_app", "args": {"name": "browser"}}
+{"text": "go to github.com", "tool": "open_url", "args": {"url": "github.com"}}
+{"text": "open stackoverflow.com", "tool": "open_url", "args": {"url": "stackoverflow.com"}}
+{"text": "open reddit.com in a private window", "tool": "open_url", "args": {"url": "reddit.com", "private": true}}
+{"text": "google standing desks", "tool": "web_search", "args": {"query": "standing desks", "engine": "google"}}
+{"text": "search the web for standing desks", "tool": "web_search", "args": {"query": "standing desks", "engine": "google"}}
+{"text": "search youtube for guitar lessons", "tool": "web_search", "args": {"query": "guitar lessons", "engine": "youtube"}}
+{"text": "search github for neovim plugins", "tool": "web_search", "args": {"query": "neovim plugins", "engine": "github"}}
+{"text": "switch to the gruvbox theme", "tool": "set_theme", "args": {"theme": "Gruvbox"}}
+{"text": "change my theme to Gruvbox", "tool": "set_theme", "args": {"theme": "Gruvbox"}}
+{"text": "set the theme to tokyo night", "tool": "set_theme", "args": {"theme": "Tokyo Night"}}
+{"text": "next wallpaper", "tool": "set_theme", "args": {"theme": "next_background"}}
+{"text": "give me a different background", "tool": "set_theme", "args": {"theme": "next_background"}}
+{"text": "open bluetooth settings", "tool": "open_panel", "args": {"panel": "bluetooth"}}
+{"text": "I want to connect my headphones, show the bluetooth panel", "tool": "open_panel", "args": {"panel": "bluetooth"}}
+{"text": "show me the wifi networks", "tool": "open_panel", "args": {"panel": "network"}}
+{"text": "open clipboard history", "tool": "open_panel", "args": {"panel": "clipboard"}}
+{"text": "open the emoji picker", "tool": "open_panel", "args": {"panel": "emojis"}}
+{"text": "run a speed test", "tool": "open_panel", "args": {"panel": "speedtest"}}
+{"text": "open the omarchy menu", "tool": "open_panel", "args": {"panel": "menu"}}
+{"text": "show all my apps", "tool": "open_panel", "args": {"panel": "apps"}}
+{"text": "open the agents panel", "tool": "open_panel", "args": {"panel": "agents"}}
+{"text": "show my reminders", "tool": "open_panel", "args": {"panel": "reminders"}}
+{"text": "take a screenshot", "tool": "desktop_action", "args": {"action": "screenshot"}}
+{"text": "grab a picture of my screen", "tool": "desktop_action", "args": {"action": "screenshot"}}
+{"text": "start recording the screen", "tool": "desktop_action", "args": {"action": "screenrecord"}}
+{"text": "stop the screen recording", "tool": "desktop_action", "args": {"action": "screenrecord"}}
+{"text": "open the color picker", "tool": "desktop_action", "args": {"action": "color_picker"}}
+{"text": "lock my computer", "tool": "desktop_action", "args": {"action": "lock"}}
+{"text": "I'm stepping away, lock the screen", "tool": "desktop_action", "args": {"action": "lock"}}
+{"text": "how much battery do I have left", "tool": "desktop_action", "args": {"action": "battery"}}
+{"text": "battery level", "tool": "desktop_action", "args": {"action": "battery"}}
+{"text": "what time is it", "tool": "desktop_action", "args": {"action": "time"}}
+{"text": "got the time", "tool": "desktop_action", "args": {"action": "time"}}
+{"text": "what's the date today", "tool": "desktop_action", "args": {"action": "date"}}
+{"text": "what day is it", "tool": "desktop_action", "args": {"action": "date"}}
+{"text": "switch to power saver mode", "tool": "desktop_action", "args": {"action": "power_saver"}}
+{"text": "I want maximum performance mode", "tool": "desktop_action", "args": {"action": "power_performance"}}
+{"text": "turn on do not disturb", "tool": "desktop_action", "args": {"action": "toggle_dnd"}}
+{"text": "stop showing me notifications for now", "tool": "desktop_action", "args": {"action": "toggle_dnd"}}
+{"text": "keep the computer awake", "tool": "desktop_action", "args": {"action": "toggle_idle"}}
+{"text": "don't let the screen go to sleep", "tool": "desktop_action", "args": {"action": "toggle_idle"}}
+{"text": "hide the top bar", "tool": "desktop_action", "args": {"action": "toggle_bar"}}
+{"text": "clear all notifications", "tool": "desktop_action", "args": {"action": "clear_notifications"}}
+{"text": "set a timer for 5 minutes", "tool": "desktop_action", "args": {"action": "set_timer", "minutes": 5}}
+{"text": "five minute timer", "tool": "desktop_action", "args": {"action": "set_timer", "minutes": 5}}
+{"text": "set a 12 minute timer for the pasta", "tool": "desktop_action", "args": {"action": "set_timer", "minutes": 12, "label": "pasta"}}
+{"text": "cancel what you're doing in the background", "tool": "desktop_action", "args": {"action": "cancel_tasks"}}
+{"text": "type hello world", "tool": "dictate_text", "args": {"text": "hello world"}}
+{"text": "dictate hello world", "tool": "dictate_text", "args": {"text": "hello world"}}
+{"text": "write out see you tomorrow", "tool": "dictate_text", "args": {"text": "see you tomorrow"}}
+{"text": "what's on my screen", "tool": "see_screen", "args": {}}
+{"text": "can you read this error for me", "tool": "see_screen", "args": {}}
+{"text": "what does this chart show", "tool": "see_screen", "args": {}}
+{"text": "hello", "tool": "quick_reply", "args": {}}
+{"text": "thanks", "tool": "quick_reply", "args": {}}
+{"text": "are you there", "tool": "quick_reply", "args": {}}
+{"text": "good morning", "tool": "quick_reply", "args": {}}
+{"text": "what is the capital of Australia", "tool": "escalate", "args": {"target": "local"}}
+{"text": "who won the world cup in 1998", "tool": "escalate", "args": {"target": "local"}}
+{"text": "explain how a heat pump works", "tool": "escalate", "args": {"target": "local"}}
+{"text": "tell me a joke", "tool": "escalate", "args": {"target": "local"}}
+{"text": "write a haiku about autumn", "tool": "escalate", "args": {"target": "local"}}
+{"text": "what do you think about Go versus Rust", "tool": "escalate", "args": {"target": "local"}}
+{"text": "I'm exhausted today", "tool": "escalate", "args": {"target": "local"}}
+{"text": "my office has a really nice workspace now", "tool": "escalate", "args": {"target": "local"}}
+{"text": "should I replace the windows in my house", "tool": "escalate", "args": {"target": "local"}}
+{"text": "who directed Rear Window", "tool": "escalate", "args": {"target": "local"}}
+{"text": "what's the theme of Hamlet", "tool": "escalate", "args": {"target": "local"}}
+{"text": "how loud is a jet engine", "tool": "escalate", "args": {"target": "local"}}
+{"text": "why do bats sleep upside down", "tool": "escalate", "args": {"target": "local"}}
+{"text": "what time is it in Tokyo", "tool": "escalate", "args": {"target": "local"}}
+{"text": "will it rain in London on Friday", "tool": "escalate", "args": {"target": "local"}}
+{"text": "don't close the window", "tool": "escalate", "args": {"target": "local"}}
+{"text": "I closed the window by mistake yesterday", "tool": "escalate", "args": {"target": "local"}}
+{"text": "how do I take a screenshot on a Mac", "tool": "escalate", "args": {"target": "local"}}
+{"text": "what does mute mean in chess", "tool": "escalate", "args": {"target": "local"}}
+{"text": "how do timers work in JavaScript", "tool": "escalate", "args": {"target": "local"}}
+{"text": "who wrote Close to the Edge", "tool": "escalate", "args": {"target": "local"}}
+{"text": "is Spotify better than Apple Music", "tool": "escalate", "args": {"target": "local"}}
+{"text": "did I already lock the door I wonder", "tool": "escalate", "args": {"target": "local"}}
+{"text": "what's 15 percent of 240 plus tax", "tool": "escalate", "args": {"target": "local"}}
+{"text": "how do you say good morning in Danish", "tool": "escalate", "args": {"target": "local"}}
+{"text": "the volume of a sphere is what again", "tool": "escalate", "args": {"target": "local"}}
+{"text": "what's the best way to open a wine bottle without a corkscrew", "tool": "escalate", "args": {"target": "local"}}
+{"text": "I love this song", "tool": "escalate", "args": {"target": "local"}}
+{"text": "tell me about the history of the browser", "tool": "escalate", "args": {"target": "local"}}
+{"text": "what's a good name for a cat", "tool": "escalate", "args": {"target": "local"}}
+{"text": "never mute me", "tool": "escalate", "args": {"target": "local"}}
+{"text": "the brightness of the sun is incredible", "tool": "escalate", "args": {"target": "local"}}
+{"text": "can you recommend a good theme park", "tool": "escalate", "args": {"target": "local"}}
+{"text": "my screen time was way too high last week", "tool": "escalate", "args": {"target": "local"}}
+{"text": "what is workspace tiling anyway", "tool": "escalate", "args": {"target": "local"}}
+{"text": "commit my changes and open a pull request", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "find the bug in my login code", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "check my email for anything from Anna", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "rename all the photos in my downloads folder by date", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "book a table for two on Friday", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "install Blender for me", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "why is my wifi so slow, can you fix it", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "add milk to my shopping list in Basecamp", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "run the tests and tell me what fails", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "open HEY and reply to the last email saying I'll be late", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "open the browser and order batteries", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "what changed in the last three commits", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "restart the web server on production", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "summarize the PDF on my desktop", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "update my system", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "delete the old docker images", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "move my meeting with Jeff to Thursday", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "see why the build is failing", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "clean up my desktop folder", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "log in to my bank and check the balance", "tool": "escalate", "args": {"target": "agent"}}
+{"text": "now 4", "tool": "switch_workspace", "args": {"target": "4"}, "before": [{"role": "user", "content": "go to workspace 3"}, {"role": "assistant", "content": "Switched to workspace 3."}]}
+{"text": "and the next one", "tool": "switch_workspace", "args": {"target": "next"}, "before": [{"role": "user", "content": "go to workspace 3"}, {"role": "assistant", "content": "Switched to workspace 3."}]}
+{"text": "a bit more", "tool": "adjust_audio", "args": {"action": "up"}, "before": [{"role": "user", "content": "turn it up"}, {"role": "assistant", "content": "Turned it up."}]}
+{"text": "more", "tool": "adjust_audio", "args": {"action": "up"}, "before": [{"role": "user", "content": "turn it up"}, {"role": "assistant", "content": "Turned it up."}]}
+{"text": "no, too much", "tool": "adjust_audio", "args": {"action": "down"}, "before": [{"role": "user", "content": "turn it up"}, {"role": "assistant", "content": "Turned it up."}]}
+{"text": "how old is he", "tool": "escalate", "args": {"target": "local"}, "before": [{"role": "user", "content": "who runs Shopify"}, {"role": "assistant", "content": "Tobi Lütke is the CEO of Shopify."}]}
+{"text": "and before that", "tool": "escalate", "args": {"target": "local"}, "before": [{"role": "user", "content": "who runs Shopify"}, {"role": "assistant", "content": "Tobi Lütke is the CEO of Shopify."}]}
+{"text": "are you sure", "tool": "escalate", "args": {"target": "local"}, "before": [{"role": "user", "content": "who runs Shopify"}, {"role": "assistant", "content": "Tobi Lütke is the CEO of Shopify."}]}
+{"text": "tell me more", "tool": "escalate", "args": {"target": "local"}, "before": [{"role": "user", "content": "who runs Shopify"}, {"role": "assistant", "content": "Tobi Lütke is the CEO of Shopify."}]}
+{"text": "turn the volume down", "tool": "adjust_audio", "args": {"action": "down"}, "before": [{"role": "user", "content": "who runs Shopify"}, {"role": "assistant", "content": "Tobi Lütke is the CEO of Shopify."}]}
+{"text": "thanks", "tool": "quick_reply", "args": {}, "before": [{"role": "user", "content": "who runs Shopify"}, {"role": "assistant", "content": "Tobi Lütke is the CEO of Shopify."}]}
+{"text": "great, now commit it", "tool": "escalate", "args": {"target": "agent"}, "before": [{"role": "user", "content": "fix the failing test"}, {"role": "assistant", "content": "I fixed the date parsing and the test passes now."}]}
+{"text": "do the same for the other file", "tool": "escalate", "args": {"target": "agent"}, "before": [{"role": "user", "content": "fix the failing test"}, {"role": "assistant", "content": "I fixed the date parsing and the test passes now."}]}
+{"text": "now pause the music", "tool": "media_control", "args": {"action": "play_pause"}, "before": [{"role": "user", "content": "open Spotify"}, {"role": "assistant", "content": "Opening Spotify."}]}
+{"text": "and Discord too", "tool": "open_app", "args": {"name": "Discord"}, "before": [{"role": "user", "content": "open Spotify"}, {"role": "assistant", "content": "Opening Spotify."}]}
